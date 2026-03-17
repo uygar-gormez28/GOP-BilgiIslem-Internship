@@ -1,5 +1,5 @@
 Temel Çalışma Mantığı
-Bilgisayarlar dört ana aşamada çalışır [01:17]:
+Bilgisayarlar dört ana aşamada çalışır 
 
 Girdi (Input): Klavye, fare veya dokunmatik ekran aracılığıyla komutların alınması.
 
@@ -10,13 +10,13 @@ Depolama (Storage): Verilerin hafızada tutulması.
 Çıktı (Output): Sonuçların ekran veya hoparlör gibi aygıtlarla kullanıcıya sunulması.
 
 İkili Sayı Sistemi (Binary)
-Bilgisayarların dili sadece 0 ve 1 rakamlarından oluşur [01:54]. Bu rakamlar elektriksel olarak "Var" (1) ve "Yok" (0) durumlarını temsil eder. Bizim girdiğimiz tüm metinler ve görseller arka planda bu karmaşık 0-1 dizilerine dönüştürülür [02:06].
+Bilgisayarların dili sadece 0 ve 1 rakamlarından oluşur . Bu rakamlar elektriksel olarak "Var" (1) ve "Yok" (0) durumlarını temsil eder. Bizim girdiğimiz tüm metinler ve görseller arka planda bu karmaşık 0-1 dizilerine dönüştürülür .
 
 Önemli Donanım Parçaları
-Depolama (HDD ve SSD): Verilerin kalıcı olarak saklandığı yerdir [02:51]. HDD'ler manyetik diskler üzerine fiziksel çukurlar açarak (çukur 1, düz yer 0), SSD'ler ise mikroçipler kullanarak veri kaydeder [03:09].
+Depolama (HDD ve SSD): Verilerin kalıcı olarak saklandığı yerdir . HDD'ler manyetik diskler üzerine fiziksel çukurlar açarak (çukur 1, düz yer 0), SSD'ler ise mikroçipler kullanarak veri kaydeder .
 
-İşlemci (CPU): Bilgisayarın "kalbi" gibidir; tüm veri akışını yönetir ve hesaplamaları yapar [04:01]. İçindeki transistörler sayesinde işlemleri inanılmaz bir hızla gerçekleştirir [04:49].
+İşlemci (CPU): Bilgisayarın "kalbi" gibidir; tüm veri akışını yönetir ve hesaplamaları yapar  İçindeki transistörler sayesinde işlemleri inanılmaz bir hızla gerçekleştirir .
 
-Ekran Kartı (GPU): Özellikle oyun gibi yüksek grafik gücü gerektiren işlemlerde görüntü verilerini işleyip monitöre aktarır [04:31].
+Ekran Kartı (GPU): Özellikle oyun gibi yüksek grafik gücü gerektiren işlemlerde görüntü verilerini işleyip monitöre aktarır .
 
-Sonuç: Video, bilgisayarları akıllı yapanın aslında onları üreten ve kullanan insanların hayal gücü olduğunu vurgulayarak sona eriyor [05:32].
+Sonuç: Video, bilgisayarları akıllı yapanın aslında onları üreten ve kullanan insanların hayal gücü olduğunu vurgulayarak sona eriyor .
