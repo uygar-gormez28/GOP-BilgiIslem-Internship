@@ -1,0 +1,20 @@
+Bilgisayar Parçaları;
+ -Anakart
+ -Işlemci
+ -Sabit Disk
+ -Ram
+ -SSD
+ -Ekran Kartı
+ -Kasa
+ -Soğutucu
+ -Güç Kaynağı
+
+1-Anakart :Bilgisarın tüm birleşenlerini bir araya getiren ve onların birbiri ile iletişim kurmasını sağlayan devre kartı. Uygun fiyatlı
+2-Işlemci(CPU) :Bilgisayarın beynidir. ne yaparsanız yapın her komu tönce işlemciden geçer tüm kararları o verir. 
+3-Sabit Disk: Bilgisayarın hafzasıdır. Belgeler ,fotolar her şey burada saklanır büyük miktarda veri saklar ama yavaştır çünkü içinde metal disk var.
+4-Ram: Geçici hafızadır. blgisayar kapalıyken içindekler silinir.
+5-SSD: Sabit diskin modern ve hızlı versiyonudur.  pahalıdır
+6-Ekran kartı(GPU): Bilgisayarın görüntü işleme birimidir.
+7-Kasa: Dış iskelettir.
+8-Soğutucu: Bilgisayarı soğutur. ikiye ayrılır hava soğutma ile sıvı soğutma
+9-Güç kaynağı: sistemin çalışmasını sağlar watt değeri önemli
